@@ -6,6 +6,20 @@
 
 ## [Unreleased]
 
+### Added
+
+- **鉴权加固（mcp_perm）**: async 工具装饰后 wrapper 保持 async 语义，修复协程体内读不到
+  `_current_perm_scope`（OWN 数据范围静默失效）与后台任务校验误拒问题；admin 模式下
+  AuthContext 缺失 fail-closed 拒绝，tool 模式维持无鉴权全量放行。
+- **三级数据范围可见性引擎**: `auth/context.py` 新增 `scope_visibility_where()`（平台/部门/个人
+  服务端强制过滤）与 `current_team_id()`；`utils/enums.py` 新增 `DataScope`、`PublishStatus`
+  （发布审核门槛：PENDING/REJECTED 仅归属者可见，NULL 视为已审核）。
+- 新增测试：`tests/test_auth_failclosed.py`。
+
+### Changed
+
+- auth 中间件移除 `new_access_token` 死分支；`AuthContext` 新增 `team_ids` 字段。
+
 ## [0.2.0] - 2026-08-26
 
 ### Added
