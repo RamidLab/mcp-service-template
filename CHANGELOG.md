@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-11-04
+
 ### Changed
 
 - **示例域对齐**: Product / ProductPrice 字段改为与同族 backend/frontend demo 商品契约一致
@@ -32,6 +34,8 @@
 - **权限发现补登记导出工具模块**（[`auth/discovery.py`](service_mcp/auth/discovery.py)）：`get_all_permissions`
   只扫手写的 `_TOOL_MODULES`，`export_tools` 漏在里面——工具照旧能用、超管照旧能调，但它声明的
   权限码永远不进 `/permissions`，后端 RBAC 里就没有这一行，除超管以外的人一个都拿不到。
+  新增 [`tests/test_auth_discovery.py`](tests/test_auth_discovery.py) 逐模块扫工具包，把"声明过码的模块
+  必须都在扫描清单里"与"下发的码要能查到资源名/操作名"钉成可红的断言。
 
 ### Security
 
@@ -143,7 +147,8 @@
 - 示例实体 Product / ProductPrice 端到端实现，演示全部核心模式（含价格冲突版本化、复合键删除）。
   历史字段名（product_code 等）仅出现在本历史条目，当前代码契约已对齐 backend/frontend。
 
-[unreleased]: https://github.com/RamidLab/mcp-service-template/compare/v0.3.0...HEAD
+[unreleased]: https://github.com/RamidLab/mcp-service-template/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/RamidLab/mcp-service-template/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/RamidLab/mcp-service-template/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/RamidLab/mcp-service-template/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/RamidLab/mcp-service-template/compare/v0.1.0...v0.1.1
