@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-22
+
 ### Changed
 
 - **文档规范**：在 `AGENTS.md` 关联根目录 `docs/git-workflow.md`，明确模板族提交信息、逐提交 CHANGELOG、版本收口、tag 与 Release 规范。
@@ -168,7 +170,8 @@
 - 示例实体 Product / ProductPrice 端到端实现，演示全部核心模式（含价格冲突版本化、复合键删除）。
   历史字段名（product_code 等）仅出现在本历史条目，当前代码契约已对齐 backend/frontend。
 
-[unreleased]: https://github.com/RamidLab/mcp-service-template/compare/v0.4.1...HEAD
+[unreleased]: https://github.com/RamidLab/mcp-service-template/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/RamidLab/mcp-service-template/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/RamidLab/mcp-service-template/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/RamidLab/mcp-service-template/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/RamidLab/mcp-service-template/compare/v0.2.0...v0.3.0
