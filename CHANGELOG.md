@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- **文档规范**：在 `AGENTS.md` 关联根目录 `docs/git-workflow.md`，明确模板族提交信息、逐提交 CHANGELOG、版本收口、tag 与 Release 规范。
+
 ## [0.4.1] - 2026-11-04
 
 ### Security
